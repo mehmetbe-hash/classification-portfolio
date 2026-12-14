@@ -3,7 +3,7 @@ title: Classification Portfolio
 emoji: 🧠
 colorFrom: blue
 colorTo: indigo
-sdk: gradio
+sdk: streamlit
 app_file: app.py
 pinned: false
 ---
@@ -44,5 +44,5 @@ Classification/
    ```
 2. Run the interactive demo app (for Hugging Face Spaces or local preview):
    ```bash
-   python app.py
+   streamlit run app.py
    ```
